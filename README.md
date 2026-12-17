@@ -52,7 +52,7 @@ Accuracy achieved in a later experiment: **96.67%**
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/iris-flower-classification.git
+git clone https://github.com/vaishnav9dev/iris-flower-classification.git
 ```
 
 ### 2. Navigate into the project
